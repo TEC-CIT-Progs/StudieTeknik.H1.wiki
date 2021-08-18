@@ -10,11 +10,15 @@ Eleverne skal bruge nogen studietekniske værktøjer, men de belastes med faglig
 ## Faglig belastning
 * UnitTest
   * <http://junit.sourceforge.net/doc/cookstour/cookstour.htm>
+  * <https://xunit.net/docs/getting-started/netfx/visual-studio>
 
 Forklar begreberne i UnitTest
 * TestCase
 * TestSuite
 * TestRunner
+* xUnit/Theory
+* xUnit/Fact
+
 * 
 
 
