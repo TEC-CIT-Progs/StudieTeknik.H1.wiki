@@ -1,0 +1,20 @@
+# Udvidet koncentrationsforløb
+_Om hvordan man takler udfordringen ved at koncentrere sig i længere tid, og bekæmpe overspringshandlinger._
+
+Eleverne skal bruge nogen studietekniske værktøjer, men de belastes med fagligt indhold.
+
+## Værktøjer
+
+* Podomoro
+
+## Faglig belastning
+* UnitTest
+  * <http://junit.sourceforge.net/doc/cookstour/cookstour.htm>
+
+Forklar begreberne i UnitTest
+* TestCase
+* TestSuite
+* TestRunner
+* 
+
+
