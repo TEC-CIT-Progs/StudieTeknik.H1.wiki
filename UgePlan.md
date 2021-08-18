@@ -8,6 +8,7 @@
 * Kodedokumentation
   * Visual Studio
   * Doxygen
-  * 
+* Planlægning
+  * GitHub
 ## Torsdag
 ## Fredag
