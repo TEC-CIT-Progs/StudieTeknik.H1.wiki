@@ -11,6 +11,7 @@ Eleverne skal bruge nogen studietekniske værktøjer, men de belastes med faglig
 * UnitTest
   * <http://junit.sourceforge.net/doc/cookstour/cookstour.htm>
   * <https://xunit.net/docs/getting-started/netfx/visual-studio>
+  * <https://www.youtube.com/watch?v=ub3P8c87cwk>
 
 Forklar begreberne i UnitTest
 * TestCase
@@ -21,4 +22,11 @@ Forklar begreberne i UnitTest
 
 * Hvordan er der benyttet design patterns til udvikling UnitTest framwork'et
 
-
+Praktisk
+* Lav unittest til CurrencyConverter'en du finde på <https://github.com/TEC-CIT-Progs/CurrencyConverter_viaECB_ripoff>.
+  * Startmed at lave en `fork`, og clon denne til din maskine.
+  * tilføje unitTest, som i vejledningerne, commit og push (til din egen `fork`)
+* Skriv test til metoderne i CurrencyConverter klassen:
+  * GetCurrencyTags()
+  * GetCurrencyRateInEuro(string currency)
+  * GetExchangeRate()
