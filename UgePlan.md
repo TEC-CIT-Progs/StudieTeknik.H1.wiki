@@ -11,5 +11,5 @@
   * Doxygen
 * Planlægning
   * GitHub
-## [Torsdag]
+## [[Torsdag]]
 ## Fredag
