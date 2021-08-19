@@ -19,6 +19,6 @@ Forklar begreberne i UnitTest
 * xUnit/Theory
 * xUnit/Fact
 
-* 
+* Hvordan er der benyttet design patterns til udvikling UnitTest framwork'et
 
 
