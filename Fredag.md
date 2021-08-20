@@ -17,6 +17,7 @@ Hvor vil du gemme dine noter?
     * i evernotes?
       * [Roam](https://roamresearch.com/)
       * https://www.remnote.io/
+      * Notion
     * oneNote/oneDrive?
     * dropbox, google docs/drev?
     * i et github repo?
