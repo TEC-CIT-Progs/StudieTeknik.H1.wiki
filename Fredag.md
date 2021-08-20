@@ -1,16 +1,20 @@
 # Opsamling og afrunding
 
+## Organiser
 * organiser dine noter om hvad du har været igennem i ugen, 
   * og noter hvilke metoder og strategier du vil bruge i din uddannelse
 
+### praksis
 Lav f.eks. en 
   * tutorial over git flow (clone, pull, merge, push ...),
   * et mindmap over unittest,
   * vil du bruge flashcards/spaced repetition til at blive helt skarp i noget du har lært?
 
+## Fremtiden
 Hvor vil du gemme dine noter?
   * i kinabogen?
   * på skyen,
-    * oneNote/oneDrive
-    * dropbox, google docs/drev
+    * i evernotes?
+    * oneNote/oneDrive?
+    * dropbox, google docs/drev?
     * i et github repo?
