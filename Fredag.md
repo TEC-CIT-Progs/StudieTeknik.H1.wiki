@@ -3,6 +3,7 @@
 ## Organiser
 * organiser dine noter om hvad du har været igennem i ugen, 
   * og noter hvilke metoder og strategier du vil bruge i din uddannelse
+  Ali Abdaal <https://www.youtube.com/watch?v=OP3dA2GcAh8>
 
 ### praksis
 Lav f.eks. en 
