@@ -1,7 +1,7 @@
 ## Mandag
 * Notakteknik
    * case: Regulære udtryk
-## Tirsdag
+## [[Tirsdag]]
 * Spaced Repetition
 * Flash cards
 ## Onsdag
