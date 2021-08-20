@@ -15,7 +15,9 @@ Hvor vil du gemme dine noter?
   * i kinabogen?
   * på skyen,
     * i evernotes?
+      * [Roam](https://roamresearch.com/)
+      * https://www.remnote.io/
     * oneNote/oneDrive?
     * dropbox, google docs/drev?
     * i et github repo?
-    * [Roam](https://roamresearch.com/)
+
