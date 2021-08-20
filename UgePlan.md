@@ -13,3 +13,7 @@
   * GitHub
 ## [[Torsdag]]
 ## [[Fredag]]
+* Opsamling og afrunding
+  * Organiser
+    * praksis
+  * Fremtiden
