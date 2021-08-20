@@ -24,3 +24,5 @@ Hvor vil du gemme dine noter?
     * dropbox, google docs/drev?
     * i et github repo?
 
+## Evaluering
+https://docs.google.com/document/d/1YKERq0JKGg-dMkTzHpWZEmJtT98YV2xuVOmGboQEC1s/edit?usp=sharing
