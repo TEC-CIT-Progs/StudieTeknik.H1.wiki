@@ -18,3 +18,4 @@ Hvor vil du gemme dine noter?
     * oneNote/oneDrive?
     * dropbox, google docs/drev?
     * i et github repo?
+    * [Roam](https://roamresearch.com/)
