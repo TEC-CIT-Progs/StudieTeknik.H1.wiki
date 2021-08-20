@@ -1,10 +1,10 @@
-## Mandag
+## [[Mandag]]
 * Notakteknik
    * case: Regulære udtryk
 ## [[Tirsdag]]
 * Spaced Repetition
 * Flash cards
-## Onsdag
+## [[Onsdag]]
 * Kodedokumentation
   * Visual Studio
      Se github projekt: https://github.com/TEC-CIT-Progs/Snake
@@ -12,4 +12,4 @@
 * Planlægning
   * GitHub
 ## [[Torsdag]]
-## Fredag
+## [[Fredag]]
