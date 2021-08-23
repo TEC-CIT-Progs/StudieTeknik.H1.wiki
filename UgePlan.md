@@ -12,6 +12,9 @@
 * Planlægning
   * GitHub
 ## [[Torsdag]]
+  * Koncentration
+  * Distraktioner
+  * Udholdenhed
 ## [[Fredag]]
 * Opsamling og afrunding
   * Organiser
