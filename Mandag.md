@@ -21,6 +21,8 @@ Se f.eks.
 Den vi plejer, for det meste, for de fleste.
 Der bliver ofte mest til at liste af punkter af alle de ting der bliver nævnt i oplægget/gennemgangen/teksten.
 
+![outline eksempel](https://msliewsclass.weebly.com/uploads/1/9/5/0/19503575/347075100.gif)
+
 ## Cornell
 
 En metode som er planket fra Cornell-university (NewYork State, USA).
