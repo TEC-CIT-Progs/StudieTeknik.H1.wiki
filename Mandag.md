@@ -20,7 +20,9 @@ Der bliver ofte mest til at liste af punkter af alle de ting der bliver nævnt i
 ## Cornell
 
 En metode som er planket fra Cornell-university (et sted i USA, tror jeg nok).
-Grundlægende opdele papiret i tre zoner. ![Papirets opdeling i Cornell-noteteknik](https://www.google.com/search?q=cornell+note+taking+techniques&rlz=1C1GCEB_enDK921DK921&sxsrf=ALeKk03i7XSu250tzvChiRiq3hu0BTsGdw:1629705667875&tbm=isch&source=iu&ictx=1&fir=ilJYlM1zM1st7M%252CBiUchfGbamiAUM%252C_&vet=1&usg=AI4_-kRq_SMEZyRw93_lA-AIITGjBh2WyA&sa=X&sqi=2&ved=2ahUKEwjKz6_b1sbyAhW1MlkFHcPeDfcQ9QF6BAgUEAE#imgrc=ilJYlM1zM1st7M)
+Grundlægende opdele papiret i tre zoner.
+ 
+![Papirets opdeling i Cornell-noteteknik](https://www.umfk.edu/sites/default/assets/Image/learningcenter/cornellnotes.png size=200*500)
 
 Det magiske ligger i de reflektioner man gør sig når det nye zoner udfyldes med Cue og Resume.
 
