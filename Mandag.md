@@ -6,7 +6,7 @@ Derudover er det nødvendigt at tage noter til tekster man læser, når de sker 
 De samme metoder, muligvis tilpasset, kan bruges til at tage noter til ideudvikling, projektmøder og meget mere.
 
 Jeg har valgt at kigge på fem stilarter:
-* [[Outline]]
+* [Outline](#Outline)
 * Cornell
 * MindMap
 * Flow
