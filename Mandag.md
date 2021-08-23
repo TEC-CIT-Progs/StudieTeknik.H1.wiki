@@ -12,6 +12,10 @@ Jeg har valgt at kigge på fem stilarter:
 * [Flow](#Flow)
 * [Write-on-slides](#Write-on-slides)
 
+Se f.eks. 
+* <https://law-hawaii.libguides.com/notetaking>
+
+
 ## Outline
 
 Den vi plejer, for det meste, for de fleste.
@@ -19,7 +23,7 @@ Der bliver ofte mest til at liste af punkter af alle de ting der bliver nævnt i
 
 ## Cornell
 
-En metode som er planket fra Cornell-university (et sted i USA, tror jeg nok).
+En metode som er planket fra Cornell-university (NewYork State, USA).
 Grundlægende opdele papiret i tre zoner.
  
 ![Papirets opdeling i Cornell-noteteknik](https://www.umfk.edu/sites/default/assets/Image/learningcenter/cornellnotes.png)
@@ -33,7 +37,25 @@ Se
 
 ## MindMap
 
+Mindmap er en slags visuel udgave af et hierarkisk outline notesystem. Men fordi det er visuelt kan arbejdet være mere intuitivt.
+
 ![](http://wz000500.vls004vm01.hostmaster.sk/wp-content/uploads/2012/09/NotesTaking-e1346859110856.jpg)
 
 ## Flow
+
+En meget intuitiv metode, hvor man noterer og tegner, og især laver pile som forbinder noterne på en mindre hierarkisk måde.
+![](http://i40.servimg.com/u/f40/11/80/70/30/notes210.jpg)
+Se: 
+* <https://law-hawaii.libguides.com/notetaking/flowbased>
+
 ## Write-on-slides
+
+![](https://s3.amazonaws.com/libapps/accounts/106594/images/notesonslides.jpg)
+
+Det er _nice_ at kunne lave sine noter på læreres præsentation.
+
+Det kræver dog:
+* at læreren _**har**_ lavet en præsentation
+* at læreren udleverer sin præsentation inden undervisningen
+* at du enten udskriver præsentationen, eller finder en god måde og applikation til at lave noterne elektronisk.
+
