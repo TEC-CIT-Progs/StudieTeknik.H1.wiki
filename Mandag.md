@@ -7,7 +7,7 @@ De samme metoder, muligvis tilpasset, kan bruges til at tage noter til ideudvikl
 
 Jeg har valgt at kigge på fem stilarter:
 * [Outline](#Outline)
-* Cornell
+* [#Cornell]
 * MindMap
 * Flow
 * Write-on-slides
