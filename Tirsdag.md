@@ -14,7 +14,7 @@ Heldigvis er der også forsket i at man kan genlære det man allerede har lært,
 https://ncase.me/remember/
 
 ## Apps
-https://apps.ankiweb.net/
-https://www.cram.com/
-https://app.mochi.cards/
-https://www.brainscape.com/
+* https://apps.ankiweb.net/
+* https://www.cram.com/
+* https://app.mochi.cards/
+* https://www.brainscape.com/
